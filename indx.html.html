@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Product</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="app">
+        <header>
+            <h1 class="bm">Product Application</h1>
+            <button id="favorites-btn" class="btn" onclick="hideHeader()">favorites</button>
+        </header>
+        <!-- <h1 class="mh" >Products List</h1>  -->
+        <div id="product-list" class="product-list"></div>
+
+        <!-- صفحة المفضلة -->
+        <div id="favorites-page" class="favorites-page" >
+        <header id="header"> 
+            <button id="back-btn" class="btn" onclick="showHeader()">back to home page</button>
+        </header>
+            <h1 class="mh">Favorite List</h1>
+            <div id="favorites-list" class="product-list"></div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
